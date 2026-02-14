@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Хоррор визуальная новелла — День Валентина. Интерактивная история с множеством концовок.">
+    <title>День Валентина — Хоррор Новелла</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particles overlay -->
+    <div id="particles-container"></div>
+
+    <!-- Vignette overlay -->
+    <div class="vignette"></div>
+
+    <!-- Scanlines effect -->
+    <div class="scanlines"></div>
+
+    <!-- Title Screen -->
+    <div id="title-screen" class="screen active">
+        <div class="title-content">
+            <div class="title-glitch" data-text="ДЕНЬ ВАЛЕНТИНА">ДЕНЬ ВАЛЕНТИНА</div>
+            <p class="title-subtitle">Хоррор Новелла</p>
+            <div class="title-date">14 февраля</div>
+            <button id="start-btn" class="btn-start" onclick="startGame()">
+                <span class="btn-text">НАЧАТЬ</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+        <div class="blood-drip"></div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen">
+        <div id="scene-image-container" class="scene-image-container">
+            <img id="scene-image" class="scene-image" src="" alt="Сцена">
+            <div class="image-overlay"></div>
+        </div>
+        <div id="text-container" class="text-container">
+            <div id="scene-text" class="scene-text"></div>
+        </div>
+        <div id="choices-container" class="choices-container"></div>
+    </div>
+
+    <!-- Ending Screen -->
+    <div id="ending-screen" class="screen">
+        <div class="ending-content">
+            <div id="ending-type" class="ending-type"></div>
+            <div id="ending-title" class="ending-title"></div>
+            <div id="ending-text" class="ending-text"></div>
+            <button class="btn-restart" onclick="restartGame()">
+                <span>НАЧАТЬ ЗАНОВО</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Audio elements -->
+    <audio id="ambience" loop preload="auto">
+        <source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
